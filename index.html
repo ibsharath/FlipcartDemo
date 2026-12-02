@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flipkart - Online Shopping</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <div class="logo">
+            Flipkart
+            <span>Explore Plus ✦</span>
+        </div>
+
+        <div class="search-box">
+            <input type="text" id="searchInput"
+                   placeholder="Search for products, brands and more">
+            <button onclick="searchProducts()">🔍</button>
+        </div>
+
+        <button class="login-btn">Login</button>
+
+        <a href="#" class="seller">Become a Seller</a>
+
+        <button class="cart-btn" onclick="toggleCart()">
+            🛒 Cart (<span id="cartCount">0</span>)
+        </button>
+    </header>
+
+    <!-- Categories -->
+    <section class="categories">
+        <div onclick="filterCategory('All')">✨<p>All</p></div>
+        <div onclick="filterCategory('Mobiles')">📱<p>Mobiles</p></div>
+        <div onclick="filterCategory('Electronics')">💻<p>Electronics</p></div>
+        <div onclick="filterCategory('Fashion')">👕<p>Fashion</p></div>
+        <div onclick="filterCategory('Home')">🛋️<p>Home</p></div>
+        <div onclick="filterCategory('Appliances')">🧺<p>Appliances</p></div>
+        <div onclick="filterCategory('Beauty')">🧴<p>Beauty</p></div>
+    </section>
+
+    <!-- Hero Banner -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Big Shopping Days!</h1>
+            <h2>Up to 60% OFF</h2>
+            <p>Discover amazing deals on your favourite products.</p>
+            <button onclick="scrollToProducts()">Shop Now</button>
+        </div>
+        <div class="hero-image">
+            🛍️
+        </div>
+    </section>
+
+    <!-- Products -->
+    <section class="products-section" id="products">
+        <h2>Best Deals For You</h2>
+
+        <div class="product-container" id="productContainer">
+        </div>
+    </section>
+
+    <!-- Shopping Cart -->
+    <div class="cart-panel" id="cartPanel">
+        <div class="cart-header">
+            <h2>My Shopping Cart</h2>
+            <button onclick="toggleCart()">✖</button>
+        </div>
+
+        <div id="cartItems"></div>
+
+        <div class="cart-total">
+            <h3>Total: ₹<span id="cartTotal">0</span></h3>
+            <button onclick="checkout()">Proceed to Checkout</button>
+        </div>
+    </div>
+
+    <div class="overlay" id="overlay" onclick="toggleCart()"></div>
+
+    <!-- Footer -->
+    <footer>
+        <h2>Flipkart</h2>
+        <p>Your favourite online shopping destination.</p>
+        <p>© 2026 Flipkart Demo Website. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
